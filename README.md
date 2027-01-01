@@ -73,11 +73,11 @@
 - Company bid-fit analysis and opportunity discovery  
 - AI-assisted procurement workflow  
 
-🔹 **Smart Parking Lot Management Simulator**  
-👉 [View Project](https://github.com/ayush13122/smart-parking-lot-management-simulator)  
-- Java-based parking lot simulation  
-- Demonstrates core data structures through real operations  
-- Browser-based project showcase  
+🔹 **Solar Power Forecasting and Neural Network Performance Analysis**  
+👉 [View Project](https://github.com/ayush13122/Solar-Forecasting)  
+- Forecasts solar power generation using historical PV and weather data  
+- Compares neural network architectures for next-hour AC power prediction  
+- Combines renewable-energy data with deep learning evaluation  
 
 ## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
