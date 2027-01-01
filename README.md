@@ -73,11 +73,11 @@
 - Company bid-fit analysis and opportunity discovery  
 - AI-assisted procurement workflow  
 
-🔹 **Solar Power Forecasting and Neural Network Performance Analysis**  
+🔹 **Solar Power Generation Forecasting & Plant Performance Analytics System**  
 👉 [View Project](https://github.com/ayush13122/Solar-Forecasting)  
 - Forecasts solar power generation using historical PV and weather data  
-- Compares neural network architectures for next-hour AC power prediction  
-- Combines renewable-energy data with deep learning evaluation  
+- Analyzes solar plant performance through generation trends and key performance indicators  
+- Uses predictive modeling to support generation forecasting and plant-level performance insights  
 
 ## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
